@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>m8a8a8yWF - Pentest Framework</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.5.4/socket.io.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>m8a8a8yWF</h1>
+            <p>Advanced Penetration Testing Framework</p>
+            <div id="status-bar">Status: <span id="status-message">Idle</span></div>
+        </header>
+
+        <main>
+            <!-- Modules Navigation -->
+            <nav class="tabs">
+                <button class="tab-btn active" data-tab="wifi-scan">WiFi Scanner</button>
+                <button class="tab-btn" data-tab="network-scan">Network Scanner</button>
+                <button class="tab-btn" data-tab="deauth">Deauth</button>
+                <button class="tab-btn" data-tab="evil-twin">Evil Twin</button>
+                <button class="tab-btn" data-tab="mitm">MitM</button>
+                <button class="tab-btn" data-tab="vuln-scan">Vuln Scanner</button>
+            </nav>
+
+            <!-- WiFi Scanner Section -->
+            <section id="wifi-scan" class="tab-content active">
+                <h2>WiFi Scanner</h2>
+                <div class="controls">
+                    <input type="text" id="wifi-interface" placeholder="Interface (e.g., wlan0mon)" value="wlan0mon">
+                    <button id="start-wifi-scan-btn">Start Scan</button>
+                    <button id="stop-wifi-scan-btn" class="danger">Stop Scan</button>
+                </div>
+                <div class="results-table-container">
+                    <table id="wifi-results-table">
+                        <thead>
+                            <tr>
+                                <th>SSID</th>
+                                <th>BSSID</th>
+                                <th>Channel</th>
+                                <th>Security</th>
+                                <th>Signal</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Network Scanner Section -->
+            <section id="network-scan" class="tab-content">
+                <h2>Network Scanner</h2>
+                <div class="controls">
+                    <input type="text" id="network-target" placeholder="Target Range (e.g., 192.168.1.0/24)" value="192.168.1.0/24">
+                    <button id="start-network-scan-btn">Scan Network</button>
+                </div>
+                <div class="results-table-container">
+                    <table id="network-results-table">
+                        <thead>
+                            <tr>
+                                <th>IP</th>
+                                <th>Hostname</th>
+                                <th>MAC</th>
+                                <th>Vendor</th>
+                                <th>State</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Deauth Section -->
+            <section id="deauth" class="tab-content">
+                <h2>Deauth Attack</h2>
+                <div class="controls">
+                    <input type="text" id="deauth-interface" placeholder="Interface (e.g., wlan0mon)" value="wlan0mon">
+                    <input type="text" id="deauth-target" placeholder="Target MAC">
+                    <input type="text" id="deauth-gateway" placeholder="Gateway MAC">
+                    <button id="start-deauth-btn" class="warning">Start Attack</button>
+                    <button id="stop-deauth-btn" class="danger">Stop Attack</button>
+                </div>
+            </section>
+
+            <!-- Evil Twin Section -->
+            <section id="evil-twin" class="tab-content">
+                <h2>Evil Twin Attack</h2>
+                <div class="controls">
+                    <input type="text" id="et-interface" placeholder="Interface (e.g., wlan0mon)" value="wlan0mon">
+                    <input type="text" id="et-ssid" placeholder="SSID">
+                    <input type="number" id="et-channel" placeholder="Channel" value="6">
+                    <button id="start-et-btn" class="warning">Start Evil Twin</button>
+                    <button id="stop-et-btn" class="danger">Stop Evil Twin</button>
+                </div>
+            </section>
+
+            <!-- MitM Section -->
+            <section id="mitm" class="tab-content">
+                <h2>Man-in-the-Middle</h2>
+                <div class="controls">
+                    <input type="text" id="mitm-interface" placeholder="Interface (e.g., eth0)" value="eth0">
+                    <input type="text" id="mitm-target-ip" placeholder="Target IP">
+                    <input type="text" id="mitm-gateway-ip" placeholder="Gateway IP">
+                    <input type="text" id="mitm-target-mac" placeholder="Target MAC">
+                    <input type="text" id="mitm-gateway-mac" placeholder="Gateway MAC">
+                    <button id="start-mitm-btn" class="warning">Start MitM</button>
+                    <button id="stop-mitm-btn" class="danger">Stop MitM</button>
+                </div>
+                <div class="log-container">
+                    <h3>Packet Logs</h3>
+                    <div id="mitm-logs" class="logs"></div>
+                </div>
+            </section>
+
+            <!-- Vuln Scan Section -->
+            <section id="vuln-scan" class="tab-content">
+                <h2>Vulnerability Scanner</h2>
+                <div class="controls">
+                    <input type="text" id="vuln-target" placeholder="Target IP">
+                    <button id="start-vuln-scan-btn">Scan Vulnerabilities</button>
+                </div>
+                <div id="vuln-results" class="results-json"></div>
+            </section>
+
+        </main>
+    </div>
+</body>
+</html>

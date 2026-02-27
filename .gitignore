@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+hostapd.conf
+dnsmasq.conf
+m8a8a8yWF/verification/

@@ -1,0 +1,45 @@
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-311-837
+(3922) wsgi starting up on http://0.0.0.0:5000
+(3922) accepted ('127.0.0.1', 56622)
+127.0.0.1 - - [27/Feb/2026 00:55:44] "GET / HTTP/1.1" 200 6076 0.006819
+127.0.0.1 - - [27/Feb/2026 00:55:44] "GET /static/css/style.css HTTP/1.1" 200 3783 0.008877
+127.0.0.1 - - [27/Feb/2026 00:55:44] "GET /static/js/main.js HTTP/1.1" 200 5960 0.001328
+127.0.0.1 - - [27/Feb/2026 00:55:45] "GET /socket.io/?EIO=4&transport=polling&t=PoSc2-h HTTP/1.1" 200 300 0.000576
+127.0.0.1 - - [27/Feb/2026 00:55:45] "POST /socket.io/?EIO=4&transport=polling&t=PoSc2_G&sid=CBt7wy3ZvW8Qf3wDAAAA HTTP/1.1" 200 219 0.000769
+(3922) accepted ('127.0.0.1', 56634)
+127.0.0.1 - - [27/Feb/2026 00:55:45] "GET /socket.io/?EIO=4&transport=polling&t=PoSc2_s&sid=CBt7wy3ZvW8Qf3wDAAAA HTTP/1.1" 200 181 0.000185
+127.0.0.1 - - [27/Feb/2026 00:55:45] "GET /socket.io/?EIO=4&transport=polling&t=PoSc30K&sid=CBt7wy3ZvW8Qf3wDAAAA HTTP/1.1" 200 181 0.000189
+127.0.0.1 - - [27/Feb/2026 00:55:46] "GET /socket.io/?EIO=4&transport=websocket&sid=CBt7wy3ZvW8Qf3wDAAAA HTTP/1.1" 200 0 0.613475
+ * Detected change in '/app/m8a8a8yWF/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-311-837
+(4543) wsgi starting up on http://0.0.0.0:5000
+ * Detected change in '/app/m8a8a8yWF/core/evil_twin.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-311-837
+(4557) wsgi starting up on http://0.0.0.0:5000
+(4557) accepted ('127.0.0.1', 34734)
+127.0.0.1 - - [27/Feb/2026 00:58:35] "GET / HTTP/1.1" 200 6422 0.011433
+127.0.0.1 - - [27/Feb/2026 00:58:35] "GET /static/css/style.css HTTP/1.1" 200 3783 0.013462
+127.0.0.1 - - [27/Feb/2026 00:58:35] "GET /static/js/main.js HTTP/1.1" 200 7131 0.000965
+127.0.0.1 - - [27/Feb/2026 00:58:35] "GET /socket.io/?EIO=4&transport=polling&t=PoScieW HTTP/1.1" 200 300 0.000480
+127.0.0.1 - - [27/Feb/2026 00:58:35] "POST /socket.io/?EIO=4&transport=polling&t=PoSciec&sid=2Va3eI2QhUwibWBeAAAA HTTP/1.1" 200 219 0.005596
+(4557) accepted ('127.0.0.1', 34750)
+(4557) accepted ('127.0.0.1', 34766)
+127.0.0.1 - - [27/Feb/2026 00:58:35] "GET /socket.io/?EIO=4&transport=polling&t=PoScief&sid=2Va3eI2QhUwibWBeAAAA HTTP/1.1" 200 213 0.000209
+127.0.0.1 - - [27/Feb/2026 00:58:35] "GET /socket.io/?EIO=4&transport=polling&t=PoSciev&sid=2Va3eI2QhUwibWBeAAAA HTTP/1.1" 200 181 0.000177
+127.0.0.1 - - [27/Feb/2026 00:58:36] "GET /socket.io/?EIO=4&transport=websocket&sid=2Va3eI2QhUwibWBeAAAA HTTP/1.1" 200 0 0.308769
+ * Detected change in '/app/m8a8a8yWF/core/evil_twin.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-311-837
+(5644) wsgi starting up on http://0.0.0.0:5000
+ * Detected change in '/app/m8a8a8yWF/core/wifi_scanner.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 483-311-837
+(5872) wsgi starting up on http://0.0.0.0:5000
